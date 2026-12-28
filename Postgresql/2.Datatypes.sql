@@ -79,3 +79,5 @@ FROM practice_users;
 -- wal: write ahead log : postgresql safety notebook
 -- connection pool: reuse a pre-opened set of db connection instaed of creating and closing a new connection for every single user req.
 -- \d table_name => use to show complete table struct
+-- gui best for visualizing schema and er diagram and quick data exports
+-- psql cli best for linux production server (via ssh) amd automated ci/cd/sql scripts
